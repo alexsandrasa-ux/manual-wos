@@ -1,0 +1,169 @@
+{
+  "manual": "Manual do parceiro — WOS",
+  "versao_manual": "2.0",
+  "versao_wos": "prd-3.2.1-all",
+  "gerado_em": "2026-12-02",
+  "artigos": [
+    {
+      "id": "acessar-o-wos",
+      "titulo": "Acessar o WOS",
+      "arquivo": "manual-wos-acessar-o-wos.md",
+      "resumo": "Como ativar o acesso pelo convite, entrar, aceitar o termo de parceria, usar o menu e o modo escuro, trocar de unidade e sair do WOS.",
+      "sha256": "3c672bfd61290462eda7beeb7c100571a7bfe2d0457e40a188a4882f9dde19a2",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "01-login.jpg",
+        "02-home.jpg",
+        "06-seletor-unidade.jpg",
+        "07-mobile-home.jpg",
+        "27-aceite-convite.jpg",
+        "28-aceite-convite-expirado.jpg",
+        "34-boas-vindas.jpg",
+        "46-aceite-termos.jpg",
+        "51-tema-escuro.jpg",
+        "52-menu-mais-mobile.jpg"
+      ]
+    },
+    {
+      "id": "home-reservas-e-visitas",
+      "titulo": "Início (Home), reservas e visitas",
+      "arquivo": "manual-wos-home-reservas-e-visitas.md",
+      "resumo": "O que aparece no Início (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.",
+      "sha256": "13422a394cd5eeedf14c3ca2af041a2f01c8d39c9022ab189610036fcea4ab21",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "02-home.jpg",
+        "03-home-pendentes.jpg",
+        "04-detalhes-reserva.jpg",
+        "05-recusar-reserva.jpg",
+        "23-reserva-cpf.jpg",
+        "35-visitas-precisam.jpg",
+        "36-visita-detalhes.jpg",
+        "37-visita-sugerir-horario.jpg",
+        "38-visita-recusar.jpg",
+        "48-agenda-filtrar.jpg",
+        "49-visita-cancelar.jpg"
+      ]
+    },
+    {
+      "id": "vitrine-anuncios",
+      "titulo": "Vitrine (anúncios)",
+      "arquivo": "manual-wos-vitrine-anuncios.md",
+      "resumo": "Como criar, editar, atualizar, pausar e excluir anúncios de escritório privativo, sala de reunião e espaço de eventos.",
+      "sha256": "b3632e5ecaedc8935fcceebc5756997e30916ddc5cb5b86460271a115015ab48",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "08-vitrine-cards.jpg",
+        "09-vitrine-lista.jpg",
+        "10-novo-anuncio-escolha.jpg",
+        "11-novo-anuncio-form.jpg",
+        "12-atualizar-dados.jpg",
+        "13-detalhes-anuncio.jpg",
+        "14-excluir-anuncio.jpg",
+        "15-espaco-compartilhado.jpg",
+        "39-vitrine-lixeira.jpg",
+        "40-vitrine-eventos.jpg",
+        "41-novo-evento-form.jpg",
+        "42-novo-evento-precos.jpg"
+      ]
+    },
+    {
+      "id": "performance",
+      "titulo": "Performance",
+      "arquivo": "manual-wos-performance.md",
+      "resumo": "Quais escritórios privativos estão no ar, quais saíram das buscas por confirmação vencida e como o preço se compara à faixa do bairro.",
+      "sha256": "ff91db2c5068edca32b9552ba3db2497389dbc25a61f010517f1e3c08d0215d8",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "16-performance.jpg",
+        "50-performance-drawer.jpg"
+      ]
+    },
+    {
+      "id": "contratos",
+      "titulo": "Contratos",
+      "arquivo": "manual-wos-contratos.md",
+      "resumo": "Como acompanhar os contratos dos escritórios privativos, vencimentos e documentos.",
+      "sha256": "7a51dc294766742ba4c373d2f592fe1cfc6e3c3c3a4c7c0daa854e4a54ed87a5",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "17-contratos.jpg",
+        "18-contrato-detalhes.jpg"
+      ]
+    },
+    {
+      "id": "financeiro-e-gestao-de-servicos",
+      "titulo": "Financeiro e Gestão de Serviços",
+      "arquivo": "manual-wos-financeiro-e-gestao-de-servicos.md",
+      "resumo": "Como consultar repasses e extratos no Financeiro e acessar a Gestão de Serviços.",
+      "sha256": "2043e0ab78eca4fa0b9d4ae0e369231a3a27d4eba11a44588247268211c52409",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "43-financeiro.jpg",
+        "44-financeiro-extrato.jpg",
+        "45-financeiro-extrato-oficial.jpg"
+      ]
+    },
+    {
+      "id": "configuracoes-e-equipe",
+      "titulo": "Configurações e equipe",
+      "arquivo": "manual-wos-configuracoes-e-equipe.md",
+      "resumo": "Perfis de acesso, como convidar, alterar o perfil, suspender ou remover membros da equipe, e o termo de parceria em Conta e plano.",
+      "sha256": "554d243e8d1bc6fcb4dea09c725068d681f4df5396474d19cb7eacc83fc9edef",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "19-equipe.jpg",
+        "20-alterar-perfil.jpg",
+        "24-adicionar-membro.jpg",
+        "25-membro-pendente-acoes.jpg",
+        "26-remover-membro.jpg",
+        "47-conta-e-plano.jpg"
+      ]
+    },
+    {
+      "id": "editar-espaco",
+      "titulo": "Editar espaço",
+      "arquivo": "manual-wos-editar-espaco.md",
+      "resumo": "Como manter os dados do espaço em dia: horário, responsáveis, fotos, comodidades, Wi-Fi e documentos.",
+      "sha256": "e93f38d4a74c9c01b02c892c28b023d9f81f90931d51848bb1db56faf5d0db3c",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "29-editar-espaco.jpg",
+        "30-editar-espaco-responsaveis.jpg",
+        "31-editar-espaco-fotos.jpg",
+        "32-editar-espaco-empresa.jpg",
+        "33-editar-espaco-salvar.jpg"
+      ]
+    },
+    {
+      "id": "ajuda-e-suporte",
+      "titulo": "Ajuda e suporte",
+      "arquivo": "manual-wos-ajuda-e-suporte.md",
+      "resumo": "Canais de suporte dentro do WOS e como reportar um problema.",
+      "sha256": "c620a9f5167240b6347c7a88b1ce0d22e769872590540c8835baddbe624f6b7c",
+      "atualizado_em": "2026-12-02",
+      "prints": [
+        "21-central-ajuda.jpg",
+        "22-reportar-problema.jpg"
+      ]
+    },
+    {
+      "id": "problemas-comuns",
+      "titulo": "Problemas comuns",
+      "arquivo": "manual-wos-problemas-comuns.md",
+      "resumo": "Mensagens de erro e situações comuns no WOS, com o que fazer em cada uma.",
+      "sha256": "6c977d2d6a8a548bfcdbe525ec6bed11ce69093b63f6f47265bcafc57bc03bc1",
+      "atualizado_em": "2026-12-02",
+      "prints": []
+    },
+    {
+      "id": "perguntas-frequentes",
+      "titulo": "Perguntas frequentes",
+      "arquivo": "manual-wos-perguntas-frequentes.md",
+      "resumo": "Perguntas frequentes dos parceiros sobre o WOS.",
+      "sha256": "5f49aec56fd57f01af137706c9183f77313cfd254204547872a339c501d0198e",
+      "atualizado_em": "2026-12-02",
+      "prints": []
+    }
+  ]
+}
