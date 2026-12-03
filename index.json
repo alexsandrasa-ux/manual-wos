@@ -1,16 +1,16 @@
 {
   "manual": "Manual do parceiro — WOS",
-  "versao_manual": "2.0",
-  "versao_wos": "prd-3.2.1-all",
-  "gerado_em": "2026-12-02",
+  "versao_manual": "2.1",
+  "versao_wos": "prd-3.3.0-all",
+  "gerado_em": "2026-12-03",
   "artigos": [
     {
       "id": "acessar-o-wos",
       "titulo": "Acessar o WOS",
       "arquivo": "manual-wos-acessar-o-wos.md",
       "resumo": "Como ativar o acesso pelo convite, entrar, aceitar o termo de parceria, usar o menu e o modo escuro, trocar de unidade e sair do WOS.",
-      "sha256": "3c672bfd61290462eda7beeb7c100571a7bfe2d0457e40a188a4882f9dde19a2",
-      "atualizado_em": "2026-12-02",
+      "sha256": "1b9c395dda83f3aa8781bc6ae80492f12a87395d5365ef3dcf4b8310d0f0782a",
+      "atualizado_em": "2026-12-03",
       "prints": [
         "01-login.jpg",
         "02-home.jpg",
@@ -152,8 +152,8 @@
       "titulo": "Problemas comuns",
       "arquivo": "manual-wos-problemas-comuns.md",
       "resumo": "Mensagens de erro e situações comuns no WOS, com o que fazer em cada uma.",
-      "sha256": "6c977d2d6a8a548bfcdbe525ec6bed11ce69093b63f6f47265bcafc57bc03bc1",
-      "atualizado_em": "2026-12-02",
+      "sha256": "b0820d230df0bd0f1695c32e0fafdafddcbe9aabdfb17d35de13eb1614901556",
+      "atualizado_em": "2026-12-03",
       "prints": []
     },
     {
@@ -161,8 +161,8 @@
       "titulo": "Perguntas frequentes",
       "arquivo": "manual-wos-perguntas-frequentes.md",
       "resumo": "Perguntas frequentes dos parceiros sobre o WOS.",
-      "sha256": "5f49aec56fd57f01af137706c9183f77313cfd254204547872a339c501d0198e",
-      "atualizado_em": "2026-12-02",
+      "sha256": "6bd1b12da82587287969a389e7f159b0b22f36ac4e18002d4963f847b30fd950",
+      "atualizado_em": "2026-12-03",
       "prints": []
     }
   ]

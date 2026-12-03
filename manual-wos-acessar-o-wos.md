@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-03
 id: acessar-o-wos
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.0-all
 ---
 
 # Acessar o WOS
@@ -85,24 +85,24 @@ Quando o Gestor do seu espaço adiciona você à equipe, chega um e-mail com o a
 
 ### Aceite do termo de parceria 
 
-Quando há uma versão nova do termo de parceria, o WOS pede o aceite ao **Gestor** da unidade logo na entrada, na janela `Aceite o termo para continuar`. O aceite vale para a unidade selecionada; se você gerencia mais de uma, o WOS pede o aceite em cada uma.
+Quando há uma versão nova do termo de parceria, o WOS pede o aceite ao **Gestor** da unidade logo na entrada. Hoje a janela chama `Reforma Tributária: precisamos do seu aceite` e traz o **Termo de Compromisso** da Reforma Tributária. O aceite vale para a unidade selecionada; se você gerencia mais de uma, o WOS pede o aceite em cada uma.
 
 #### 🔄 Como aceitar o termo
 
 *⏱️ ~2 minutos · Só para o perfil Gestor*
 
-1️⃣ Clique em **Ler o termo (PDF)** e leia o documento.
+1️⃣ Clique em **Consultar termo** (abre em uma nova aba) e leia o **Termo de Compromisso**.
 
-2️⃣ Marque **Li e concordo com o termo**.
+2️⃣ Marque `Li e concordo com o Termo de Compromisso.`
 
-3️⃣ Clique em **Continuar**.
+3️⃣ Clique em **Confirmar aceite**.
 
 ✅ O aceite fica registrado e você segue para o WOS. Para consultar depois, veja **Configurações → Conta e plano**.
 
 ![Janela de aceite do termo de parceria.](prints/46-aceite-termos.jpg)
 *📸 Janela de aceite do termo de parceria.*
 
-> **ℹ️ Precisa de mais tempo?** Feche a janela no **X**: ela volta no próximo login. Os perfis Operacional e Financeiro não veem essa janela, porque o aceite da unidade é feito pelo Gestor.
+> **ℹ️ Precisa de mais tempo?** Clique em **Agora não** ou feche a janela no **X**: ela volta no próximo login. Os perfis Operacional e Financeiro não veem essa janela, porque o aceite da unidade é feito pelo Gestor.
 
 ### Conhecendo a tela
 

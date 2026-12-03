@@ -2,12 +2,18 @@
 tags: [manual-wos, partner, novidades]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Manual do WOS: novidades por versão
 
 O que mudou para o parceiro em cada versão de produção do WOS. A entrada mais recente fica no topo.
+
+## prd-3.3.0-all — 2026-12-03
+
+Manual v2.1.
+
+- **Novo aceite: Termo de Compromisso da Reforma Tributária.** A janela de aceite do Gestor mudou de texto e ganhou **Consultar termo**, **Confirmar aceite** e **Agora não**. Artigo [[manual-wos-acessar-o-wos|Acessar o WOS]].
 
 ## prd-3.2.1-all — 2026-12-02
 

@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-03
 id: problemas-comuns
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.0-all
 ---
 
 # Problemas comuns
@@ -86,7 +86,7 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 → Isso é esperado. Ao trocar de unidade, o WOS recarrega na tela Início com os dados da nova unidade.
 
 **❌ "Não foi possível registrar o aceite. Tente de novo."**  
-→ Clique em **Tentar de novo**. Se continuar, feche a janela no **X** (ela volta no próximo login) e avise a Woba pela Central de ajuda.
+→ Clique em **Tentar de novo**. Se continuar, clique em **Agora não** ou feche a janela no **X** (ela volta no próximo login) e avise a Woba pela Central de ajuda.
 
 **❌ Não encontro o botão para aprovar várias reservas de uma vez**  
 → No novo Início, as reservas são aprovadas ou recusadas uma por uma, em **Aguardando você**.

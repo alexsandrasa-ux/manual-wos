@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-03
 id: perguntas-frequentes
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.0-all
 ---
 
 # Perguntas frequentes
@@ -45,7 +45,7 @@ Depois do prazo, a visita fica como "Prazo vencido" e ainda pode ser respondida.
 Na aba **Eventos** da Vitrine. Espaços com mais de 25 posições são tratados como espaços de eventos.
 
 **Por que o WOS pediu para eu aceitar um termo?**  
-Quando o termo de parceria ganha uma versão nova, o Gestor de cada unidade precisa aceitá-la no WOS. O aceite fica registrado em **Configurações → Conta e plano**.
+Quando há um termo novo, como o Termo de Compromisso da Reforma Tributária, o Gestor de cada unidade precisa aceitá-la no WOS. O aceite fica registrado em **Configurações → Conta e plano**.
 
 **O WOS mudou de visual. Perdi alguma função?**  
 Não. As funções continuam as mesmas, organizadas de outro jeito. A única que saiu foi a aprovação de várias reservas de uma vez: agora elas são respondidas uma por uma em **Aguardando você**.
