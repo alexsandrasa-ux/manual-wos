@@ -2,14 +2,14 @@
 tags: [manual-wos, partner, indice]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-03
+updated: 2026-12-04
 versao_manual: "2.1"
-versao_wos: prd-3.3.0-all
+versao_wos: prd-3.3.1-all
 ---
 
 # Manual do WOS para parceiros
 
-Como o parceiro usa o WOS, tela por tela: o que dá para fazer e o passo a passo de cada tarefa. Descreve a versão de produção **prd-3.3.0-all** (manual v2.1). É a fonte para os agentes responderem dúvidas de uso do WOS, como Laura e Hubia.
+Como o parceiro usa o WOS, tela por tela: o que dá para fazer e o passo a passo de cada tarefa. Descreve a versão de produção **prd-3.3.1-all** (manual v2.1). É a fonte para os agentes responderem dúvidas de uso do WOS, como Laura e Hubia.
 
 > Nota gerada automaticamente. Não edite à mão: as notas `manual-wos-*` e este índice são atualizados pela rotina diária do [wos-manual-parceiro](https://github.com/wobabr/wos-manual-parceiro), que roda a cada nova versão de produção do WOS.
 
