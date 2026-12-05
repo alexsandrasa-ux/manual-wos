@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-03
+updated: 2026-12-05
 id: problemas-comuns
-versao_wos: prd-3.3.0-all
+versao_wos: prd-3.3.3-all
 ---
 
 # Problemas comuns
@@ -18,6 +18,9 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 
 **❌ "Sem permissão · Você não tem permissão para acessar esta área."**  
 → Seu perfil não inclui essa tela. Clique em **Voltar** e, se precisar do acesso, peça a um Gestor da conta (veja «Perfis de acesso», no artigo [[manual-wos-configuracoes-e-equipe|Configurações e equipe]]).
+
+**❌ "As pendências dos escritórios estão temporariamente indisponíveis."**  
+→ Aparece no cartão de pendências do Início quando a lista de escritórios que precisam de atenção não carregou a tempo. Clique em **Tentar novamente**. Se continuar, aguarde alguns minutos ou fale com a Woba. Enquanto isso, você pode conferir os escritórios direto na Vitrine.
 
 **❌ Um item do menu não aparece para mim**  
 → Pode ser o seu perfil de acesso ou uma função que só existe para espaços com escritórios privativos (Performance, Contratos, Gestão de Serviços). Confira também se a unidade certa está selecionada.

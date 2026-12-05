@@ -2,12 +2,18 @@
 tags: [manual-wos, partner, novidades]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Manual do WOS: novidades por versão
 
 O que mudou para o parceiro em cada versão de produção do WOS. A entrada mais recente fica no topo.
+
+## prd-3.3.3-all — 2026-12-05
+
+Manual v2.2.
+
+- **Pendências dos escritórios no Início agora têm nova tentativa.** Quando a lista não carrega, o cartão mostra `As pendências dos escritórios estão temporariamente indisponíveis.` e o botão **Tentar novamente**, em vez de parecer que não há pendências. Artigos [[manual-wos-home-reservas-e-visitas|Início, reservas e visitas]] e [[manual-wos-problemas-comuns|Problemas comuns]].
 
 ## prd-3.3.1-all — 2026-12-04
 

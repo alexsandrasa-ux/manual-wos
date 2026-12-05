@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-05
 id: home-reservas-e-visitas
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.3-all
 ---
 
 # Início (Home), reservas e visitas
@@ -20,6 +20,7 @@ A tela Início é o seu ponto de partida diário. Ela junta o que está esperand
    - **Reservas:** reservas para aprovar ou recusar.
    - **Visitas:** visitas de leads para responder (veja a seção «Visitas»).
    - **Anúncios:** escritórios com dados vencidos, que voltam em breve ou sem confirmação, com o botão **Atualizar dados** (veja «Atualizar dados de um anúncio», no artigo [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]]).
+   - Se não for possível carregar as pendências dos escritórios, o cartão mostra `As pendências dos escritórios estão temporariamente indisponíveis.` com o botão **Tentar novamente**. Clique nele para buscar de novo; o botão fica desativado enquanto a busca acontece. Isso não significa que você está em dia: significa só que a lista não carregou.
 - **Agenda:** o calendário do espaço, em visão **Mensal**, **Quinzenal** ou **Semanal**, e a lista de compromissos do dia escolhido: reservas de salas de reunião e estações compartilhadas e visitas de leads. Escritórios privativos e serviços extras não aparecem na agenda.
 
 ![A tela Início: Aguardando você e Agenda.](prints/02-home.jpg)

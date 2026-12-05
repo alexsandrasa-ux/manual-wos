@@ -1,8 +1,8 @@
 {
   "manual": "Manual do parceiro — WOS",
-  "versao_manual": "2.1",
-  "versao_wos": "prd-3.3.1-all",
-  "gerado_em": "2026-12-04",
+  "versao_manual": "2.2",
+  "versao_wos": "prd-3.3.3-all",
+  "gerado_em": "2026-12-05",
   "artigos": [
     {
       "id": "acessar-o-wos",
@@ -29,8 +29,8 @@
       "titulo": "Início (Home), reservas e visitas",
       "arquivo": "manual-wos-home-reservas-e-visitas.md",
       "resumo": "O que aparece no Início (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.",
-      "sha256": "13422a394cd5eeedf14c3ca2af041a2f01c8d39c9022ab189610036fcea4ab21",
-      "atualizado_em": "2026-12-02",
+      "sha256": "866fdc811a1c157b861c034c91447fc9ba2492231d6f447efdb8a7720bee19f7",
+      "atualizado_em": "2026-12-05",
       "prints": [
         "02-home.jpg",
         "03-home-pendentes.jpg",
@@ -152,8 +152,8 @@
       "titulo": "Problemas comuns",
       "arquivo": "manual-wos-problemas-comuns.md",
       "resumo": "Mensagens de erro e situações comuns no WOS, com o que fazer em cada uma.",
-      "sha256": "b0820d230df0bd0f1695c32e0fafdafddcbe9aabdfb17d35de13eb1614901556",
-      "atualizado_em": "2026-12-03",
+      "sha256": "1922a4f30e041b5b897b05808d6739d0eeeaa06472194faf66eb29c16d06bd3c",
+      "atualizado_em": "2026-12-05",
       "prints": []
     },
     {
