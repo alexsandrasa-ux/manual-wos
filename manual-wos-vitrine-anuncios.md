@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-07
 id: vitrine-anuncios
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.4-all
 ---
 
 # Vitrine (anúncios)
@@ -52,7 +52,7 @@ A Vitrine reúne os anúncios do seu espaço, que são o que os clientes Woba ve
 
 3️⃣ Preencha as seções do formulário:
 
-   - **Fotos:** envie 3 fotos (JPG, PNG ou WEBP, até 8 MB cada). No escritório privativo, a IA da Woba analisa as fotos e sugere parte do preenchimento; os campos sugeridos aparecem com o selo **Sugestão** para você conferir.
+   - **Fotos:** envie 3 fotos (JPG, PNG ou WEBP, até 8 MB cada). No bloco **Preenchimento rápido com a Laura**, adicione as 3 fotos e a Laura sugere a descrição e as amenidades. Enquanto ela trabalha, aparece `A Laura está analisando as fotos…`. As amenidades sugeridas ganham o selo **Sugerida pela Laura**: confira tudo antes de salvar.
    - **Dados gerais:** nome (até 120 caracteres, sem repetir o nome de outra sala do espaço), metragem (mínimo 5 m²) e capacidade. Salas de reunião aceitam até 25 posições. Se a metragem parecer pequena para a capacidade, o WOS avisa: `Pouco espaço para essa capacidade`.
    - **Disponibilidade:** se o espaço está disponível agora ou quando volta.
    - **Preços** (só escritórios privativos): valor mensal de no mínimo R$ 500. O WOS mostra a faixa de preço da sua região e quanto você recebe depois da comissão Woba.
@@ -67,6 +67,9 @@ A Vitrine reúne os anúncios do seu espaço, que são o que os clientes Woba ve
 
 ![Formulário de cadastro de escritório privativo.](prints/11-novo-anuncio-form.jpg)
 *📸 Formulário de cadastro de escritório privativo.*
+
+![O bloco Preenchimento rápido com a Laura, no cadastro de um escritório privativo.](prints/62-vitrine-laura.jpg)
+*📸 O bloco Preenchimento rápido com a Laura, no cadastro de um escritório privativo.*
 
 > **⚠️ Nome repetido:** se já existe uma sala privativa com o mesmo nome no espaço (mesmo inativa), o WOS avisa `Já existe uma sala privativa com este nome neste espaço.` Escolha outro nome, como "Sala Ipê 2".
 
@@ -88,7 +91,7 @@ De tempos em tempos, a Woba pede que você confirme o preço e a disponibilidade
 
 *⏱️ ~1 minuto por escritório*
 
-1️⃣ Clique em **Atualizar dados**. O botão aparece no aviso `Dados desatualizados` do card, no painel de atenção e em **Aguardando você**, na tela Início.
+1️⃣ Clique em **Atualizar dados**. O botão aparece no aviso `Dados desatualizados` do card, no painel de atenção e em **Aguardando você**, no Painel.
 
 2️⃣ Na janela `Revise seu anúncio para voltar à vitrine`, confira o preço mensal. Clique em **Manter R$ X** para mantê-lo, ou informe um novo valor. Mudanças de preço passam pela análise da Woba.
 

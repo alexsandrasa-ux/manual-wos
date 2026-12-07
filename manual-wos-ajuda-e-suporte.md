@@ -2,52 +2,36 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-02
+updated: 2026-12-07
 id: ajuda-e-suporte
-versao_wos: prd-3.2.1-all
+versao_wos: prd-3.3.4-all
 ---
 
 # Ajuda e suporte
 
-> Canais de suporte dentro do WOS e como reportar um problema.
+> Como tirar dúvidas e falar com o suporte da Woba pela Laura, onde ficam as perguntas frequentes (FAQ) e como avisar sobre um problema no WOS.
 
-Ficou com dúvida ou algo não funcionou? Há três jeitos de falar com a Woba sem sair do WOS.
+Ficou com dúvida ou algo não funcionou? Fale com a Laura: ela responde na hora e, quando precisa, leva a conversa para o time de suporte da Woba.
 
-### Botão "Dúvidas? Fale com a gente"
+### Falar com a Laura
 
-O botão fica no canto inferior direito de todas as telas (no celular, logo acima da barra de baixo). Clique nele para abrir uma conversa no WhatsApp com o suporte da Woba, em uma nova aba.
+Clique em **Laura**, no menu, e escreva ou grave a sua dúvida. Você também pode usar o atalho **Pedir ajuda**. Quando o assunto precisa de uma pessoa, a Laura passa a conversa para o suporte da Woba, e as respostas chegam na própria conversa, com o título **Suporte**. Veja o passo a passo no artigo [[manual-wos-laura|Laura, sua assistente no WOS]].
 
-### Central de ajuda
+### FAQ
 
-No menu, clique em **Central de ajuda**. Você encontra três opções:
+No menu, clique em **FAQ ↗**. Abre em uma nova aba a central de ajuda para os parceiros, com respostas sobre a Woba e o WOS.
 
-1. **Reportar um problema:** o botão **Reportar** abre a janela para contar o que não funcionou (veja abaixo).
-2. **Perguntas frequentes:** o botão **Abrir perguntas** leva à central de conteúdos para parceiros, com respostas sobre a Woba e o WOS.
-3. **Falar com a gente:** o botão **Conversar pelo WhatsApp** abre uma conversa com o suporte.
+### Avisar sobre um problema no WOS
 
-![Central de ajuda.](prints/21-central-ajuda.jpg)
-*📸 Central de ajuda.*
-
-### Reportar um problema
-
-#### 🔄 Como avisar a Woba sobre um problema no WOS
-
-*⏱️ ~2 minutos*
-
-1️⃣ No menu, clique em **Central de ajuda** e, no card **Reportar um problema**, clique em **Reportar**.
-
-2️⃣ Na janela `Encontrou um problema?`, escreva em **Sua mensagem** o que aconteceu (até 2.000 caracteres).
-
-3️⃣ Clique em **Enviar**.
-
-✅ Aparece a mensagem `Obrigada! Você está ajudando a construir o WOS.` A unidade selecionada é enviada junto automaticamente.
-
-![Janela para reportar um problema.](prints/22-reportar-problema.jpg)
-*📸 Janela para reportar um problema.*
+Encontrou algo que não funciona? Conte para a Laura, do mesmo jeito que faria com o suporte. Ela encaminha para o time da Woba.
 
 > **💡 Um bom relato tem:** o que você estava tentando fazer, em qual tela, o que aconteceu e o que você esperava que acontecesse.  
 >  ✅ "Na Vitrine, cliquei em Salvar alterações no escritório Sala 12 e apareceu erro. Esperava salvar o novo preço."  
 >  ❌ "Não funciona."
+
+### Dados mantidos pela Woba
+
+Alguns dados do espaço, como os dados bancários, são mantidos pelo time da Woba. Para pedir uma alteração, use o link **Chama a gente no WhatsApp**, no aviso da própria seção, em **Editar espaço**.
 
 ### Pesquisa de satisfação
 

@@ -2,14 +2,20 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-03
+updated: 2026-12-07
 id: perguntas-frequentes
-versao_wos: prd-3.3.0-all
+versao_wos: prd-3.3.4-all
 ---
 
 # Perguntas frequentes
 
 > Perguntas frequentes dos parceiros sobre o WOS.
+
+**A Laura faz alguma coisa no WOS sem eu confirmar?**  
+Não. Antes de aprovar, recusar, fazer check-in, responder uma visita ou bloquear uma data, a Laura mostra um cartão com o resumo e só faz a ação quando você clica em **Confirmar**.
+
+**Onde foram parar a Central de ajuda e o botão do WhatsApp?**  
+O suporte agora é pela **Laura**: ela tira dúvidas e, quando precisa, leva a conversa para o time da Woba. As perguntas frequentes ficam em **FAQ ↗**, no menu.
 
 **Por que meu escritório privativo não aparece na vitrine depois de cadastrar?**  
 Escritórios privativos passam pela aprovação da Woba antes de ficarem visíveis. Enquanto isso, o status é **Em análise**. Salas de reunião são publicadas na hora.
@@ -24,7 +30,7 @@ A agenda mostra reservas de salas de reunião e estações compartilhadas. Escri
 Por segurança, o WOS mostra só parte do documento. É o suficiente para conferir a identidade na chegada sem expor o número completo.
 
 **Com que frequência devo atualizar meus anúncios?**  
-Sempre que o preço ou a disponibilidade mudarem. Além disso, a Woba pede uma confirmação periódica: fique de olho em **Aguardando você**, na tela Início, e no painel de atenção da Vitrine.
+Sempre que o preço ou a disponibilidade mudarem. Além disso, a Woba pede uma confirmação periódica: fique de olho em **Aguardando você**, no Painel, e no painel de atenção da Vitrine.
 
 **Quanto eu recebo por um escritório privativo?**  
 No campo de preço do anúncio, o WOS mostra quanto você recebe já descontada a comissão Woba.
@@ -61,4 +67,4 @@ Não. Ao abrir o convite, ela só confirma o acesso ao seu coworking e continua 
 
 #### Ficou com *alguma* dúvida?
 
-Clique em **Dúvidas? Fale com a gente**, no canto da tela, ou abra a **Central de ajuda** no menu do WOS. O time da Woba está pronto para ajudar.
+Fale com a **Laura**, no menu do WOS. Ela responde na hora e, se precisar, leva a conversa para o time da Woba. Para as perguntas frequentes, clique em **FAQ ↗**.

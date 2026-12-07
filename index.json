@@ -1,16 +1,16 @@
 {
   "manual": "Manual do parceiro — WOS",
-  "versao_manual": "2.2",
-  "versao_wos": "prd-3.3.3-all",
-  "gerado_em": "2026-12-05",
+  "versao_manual": "2.3",
+  "versao_wos": "prd-3.3.4-all",
+  "gerado_em": "2026-12-07",
   "artigos": [
     {
       "id": "acessar-o-wos",
       "titulo": "Acessar o WOS",
       "arquivo": "manual-wos-acessar-o-wos.md",
       "resumo": "Como ativar o acesso pelo convite, entrar, aceitar o termo de parceria, usar o menu e o modo escuro, trocar de unidade e sair do WOS.",
-      "sha256": "1b9c395dda83f3aa8781bc6ae80492f12a87395d5365ef3dcf4b8310d0f0782a",
-      "atualizado_em": "2026-12-03",
+      "sha256": "e0984857242e1f04c7b48335c17168fb05bbe2588fac282618a32f8aad17217a",
+      "atualizado_em": "2026-12-07",
       "prints": [
         "01-login.jpg",
         "02-home.jpg",
@@ -25,12 +25,31 @@
       ]
     },
     {
+      "id": "laura",
+      "titulo": "Laura, sua assistente no WOS",
+      "arquivo": "manual-wos-laura.md",
+      "resumo": "Como abrir a Laura e pedir a ela para aprovar ou recusar reservas, fazer check-in, responder visitas e bloquear datas, sempre com a sua confirmação. Também explica como falar com o suporte da Woba pela Laura.",
+      "sha256": "67b873b72f7e48e6b6b97b70a60f64ef1d658e088db0b40858349cc03164d718",
+      "atualizado_em": "2026-12-07",
+      "prints": [
+        "02-home.jpg",
+        "53-laura-boas-vindas.jpg",
+        "54-laura-para-hoje.jpg",
+        "55-laura-reservas.jpg",
+        "56-laura-confirmar-reserva.jpg",
+        "57-laura-feito.jpg",
+        "58-laura-visitas.jpg",
+        "59-laura-bloqueio-data.jpg",
+        "60-laura-suporte.jpg"
+      ]
+    },
+    {
       "id": "home-reservas-e-visitas",
-      "titulo": "Início (Home), reservas e visitas",
+      "titulo": "Painel, reservas e visitas",
       "arquivo": "manual-wos-home-reservas-e-visitas.md",
-      "resumo": "O que aparece no Início (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.",
-      "sha256": "866fdc811a1c157b861c034c91447fc9ba2492231d6f447efdb8a7720bee19f7",
-      "atualizado_em": "2026-12-05",
+      "resumo": "O que aparece no Painel (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.",
+      "sha256": "d1cb1017cb16156cebcd0a7bf35eaf245d00c84efeccd71d017c8babbf4d4167",
+      "atualizado_em": "2026-12-07",
       "prints": [
         "02-home.jpg",
         "03-home-pendentes.jpg",
@@ -50,8 +69,8 @@
       "titulo": "Vitrine (anúncios)",
       "arquivo": "manual-wos-vitrine-anuncios.md",
       "resumo": "Como criar, editar, atualizar, pausar e excluir anúncios de escritório privativo, sala de reunião e espaço de eventos.",
-      "sha256": "b3632e5ecaedc8935fcceebc5756997e30916ddc5cb5b86460271a115015ab48",
-      "atualizado_em": "2026-12-02",
+      "sha256": "49168a1ed38ec17aebb8ef07966bd18146691272c0571dd8f82ba2ee210999dc",
+      "atualizado_em": "2026-12-07",
       "prints": [
         "08-vitrine-cards.jpg",
         "09-vitrine-lista.jpg",
@@ -64,7 +83,8 @@
         "39-vitrine-lixeira.jpg",
         "40-vitrine-eventos.jpg",
         "41-novo-evento-form.jpg",
-        "42-novo-evento-precos.jpg"
+        "42-novo-evento-precos.jpg",
+        "62-vitrine-laura.jpg"
       ]
     },
     {
@@ -139,21 +159,18 @@
       "id": "ajuda-e-suporte",
       "titulo": "Ajuda e suporte",
       "arquivo": "manual-wos-ajuda-e-suporte.md",
-      "resumo": "Canais de suporte dentro do WOS e como reportar um problema.",
-      "sha256": "c620a9f5167240b6347c7a88b1ce0d22e769872590540c8835baddbe624f6b7c",
-      "atualizado_em": "2026-12-02",
-      "prints": [
-        "21-central-ajuda.jpg",
-        "22-reportar-problema.jpg"
-      ]
+      "resumo": "Como tirar dúvidas e falar com o suporte da Woba pela Laura, onde ficam as perguntas frequentes (FAQ) e como avisar sobre um problema no WOS.",
+      "sha256": "32b40870ecda854a579a2555407b4a8f4cccd981b3554367cc74ab541eb81eff",
+      "atualizado_em": "2026-12-07",
+      "prints": []
     },
     {
       "id": "problemas-comuns",
       "titulo": "Problemas comuns",
       "arquivo": "manual-wos-problemas-comuns.md",
       "resumo": "Mensagens de erro e situações comuns no WOS, com o que fazer em cada uma.",
-      "sha256": "1922a4f30e041b5b897b05808d6739d0eeeaa06472194faf66eb29c16d06bd3c",
-      "atualizado_em": "2026-12-05",
+      "sha256": "1998273fd1ce46682e96662edd67cc8c9066f1cf4b30bc21f6fc8e40ce3285f0",
+      "atualizado_em": "2026-12-07",
       "prints": []
     },
     {
@@ -161,8 +178,8 @@
       "titulo": "Perguntas frequentes",
       "arquivo": "manual-wos-perguntas-frequentes.md",
       "resumo": "Perguntas frequentes dos parceiros sobre o WOS.",
-      "sha256": "6bd1b12da82587287969a389e7f159b0b22f36ac4e18002d4963f847b30fd950",
-      "atualizado_em": "2026-12-03",
+      "sha256": "46c9f99dbe738124083e690d3a0bca7ab3f94e496cdbf9994437b58a3238e934",
+      "atualizado_em": "2026-12-07",
       "prints": []
     }
   ]

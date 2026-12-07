@@ -2,20 +2,23 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-05
+updated: 2026-12-07
 id: home-reservas-e-visitas
-versao_wos: prd-3.3.3-all
+versao_wos: prd-3.3.4-all
 ---
 
-# Início (Home), reservas e visitas
+# Painel, reservas e visitas
 
-> O que aparece no Início (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.
+> O que aparece no Painel (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.
 
-A tela Início é o seu ponto de partida diário. Ela junta o que está esperando uma resposta sua e a agenda do espaço.
+O Painel é o seu ponto de partida diário. Ele junta o que está esperando uma resposta sua e a agenda do espaço. No menu, ele aparece como **Painel**.
 
-### O que você vê no Início
+> **💡 Prefere resolver conversando?** Tudo o que está neste artigo também pode ser feito pela Laura: aprovar ou recusar reservas, fazer check-in e responder visitas. Veja o artigo [[manual-wos-laura|Laura, sua assistente no WOS]].
+
+### O que você vê no Painel
 
 - **Saudação:** "Bom dia", "Boa tarde" ou "Boa noite", com o seu nome.
+- **Aviso da Laura:** `Resolva em um clique com a Laura`, com o botão **Resolver com a Laura**.
 - **Aguardando você:** tudo o que precisa de uma ação sua, com o total ao lado do título. Os botões no topo separam por assunto:  Quando não há nada pendente, aparece `Você está em dia`.
    - **Reservas:** reservas para aprovar ou recusar.
    - **Visitas:** visitas de leads para responder (veja a seção «Visitas»).
@@ -23,8 +26,8 @@ A tela Início é o seu ponto de partida diário. Ela junta o que está esperand
    - Se não for possível carregar as pendências dos escritórios, o cartão mostra `As pendências dos escritórios estão temporariamente indisponíveis.` com o botão **Tentar novamente**. Clique nele para buscar de novo; o botão fica desativado enquanto a busca acontece. Isso não significa que você está em dia: significa só que a lista não carregou.
 - **Agenda:** o calendário do espaço, em visão **Mensal**, **Quinzenal** ou **Semanal**, e a lista de compromissos do dia escolhido: reservas de salas de reunião e estações compartilhadas e visitas de leads. Escritórios privativos e serviços extras não aparecem na agenda.
 
-![A tela Início: Aguardando você e Agenda.](prints/02-home.jpg)
-*📸 A tela Início: Aguardando você e Agenda.*
+![O Painel: aviso da Laura, Aguardando você e Agenda.](prints/02-home.jpg)
+*📸 O Painel: aviso da Laura, Aguardando você e Agenda.*
 
 > **⚠️ Responda às reservas pendentes no mesmo dia.** O cliente só recebe acesso ao seu espaço depois da sua aprovação. Uma reserva pendente cuja data já passou é cancelada automaticamente.
 
@@ -48,7 +51,7 @@ A tela Início é o seu ponto de partida diário. Ela junta o que está esperand
 ![Janela de recusa, com o campo de motivo opcional.](prints/05-recusar-reserva.jpg)
 *📸 Janela de recusa, com o campo de motivo opcional.*
 
-> **ℹ️ No celular,** o Início mostra os cartões **Reservas para aprovar** e **Visitas para responder**. Toque em **Aprovar reservas** ou **Responder visitas** para abrir a lista.
+> **ℹ️ No celular,** o Painel mostra os cartões **Reservas para aprovar** e **Visitas para responder**. Toque em **Aprovar reservas** ou **Responder visitas** para abrir a lista.
 
 ### Consultar a agenda
 

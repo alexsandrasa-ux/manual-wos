@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-03
+updated: 2026-12-07
 id: acessar-o-wos
-versao_wos: prd-3.3.0-all
+versao_wos: prd-3.3.4-all
 ---
 
 # Acessar o WOS
@@ -62,7 +62,7 @@ Quando o Gestor do seu espaço adiciona você à equipe, chega um e-mail com o a
 
 3️⃣ Clique em **Entrar**.
 
-✅ **Pronto!** Você cai na tela **Início**. Se tentou abrir um link específico antes de entrar (por exemplo, uma reserva enviada por e-mail), o WOS leva você direto para ele.
+✅ **Pronto!** Você cai no **Painel**. Se tentou abrir um link específico antes de entrar (por exemplo, uma reserva enviada por e-mail), o WOS leva você direto para ele.
 
 ![Tela de login do WOS.](prints/01-login.jpg)
 *📸 Tela de login do WOS.*
@@ -80,7 +80,7 @@ Quando o Gestor do seu espaço adiciona você à equipe, chega um e-mail com o a
 | Não encontramos uma conta com este e-mail. Confira o endereço. | Confira se o e-mail está certo e completo. Se estiver, peça ao Gestor do seu espaço para convidar você (veja o artigo [[manual-wos-configuracoes-e-equipe|Configurações e equipe]]). |
 | Senha incorreta. Confira e tente de novo. | Digite de novo com calma, ou use **Esqueceu a senha?**. |
 | Muitas tentativas seguidas. Aguarde alguns minutos e tente de novo. | Espere alguns minutos antes de tentar outra vez. |
-| Seu acesso está bloqueado. Fale com a Central de ajuda para liberar. | Fale com a Woba pelo WhatsApp (veja o artigo [[manual-wos-ajuda-e-suporte|Ajuda e suporte]]). |
+| Seu acesso está bloqueado. Fale com a Central de ajuda para liberar. | Peça ao Gestor do seu espaço para avisar a Woba pela Laura, ou acesse a central de ajuda para os parceiros (central.parceiros.woba.com.br). Veja o artigo [[manual-wos-ajuda-e-suporte|Ajuda e suporte]]. |
 | O login está fora do ar. Tente de novo em instantes. | É uma instabilidade do nosso lado. Aguarde um pouco e tente de novo. |
 
 ### Aceite do termo de parceria 
@@ -109,24 +109,26 @@ Quando há uma versão nova do termo de parceria, o WOS pede o aceite ao **Gesto
 No computador, o WOS tem um **menu lateral** à esquerda. De cima para baixo:
 
 1. **Seletor de unidade:** mostra o espaço que você está gerenciando agora.
-2. **Menu:** os itens estão organizados em três grupos:
-   - **Visão geral:** Início, Performance e Operações.
+2. **Laura:** o primeiro item do menu abre a sua assistente (veja o artigo [[manual-wos-laura|Laura, sua assistente no WOS]]).
+3. **Menu:** os itens estão organizados em três grupos:
+   - **Visão geral:** Painel, Performance e Operações.
    - **Serviços e operações:** Vitrine e Gestão de Serviços ↗.
    - **Administração:** Financeiro e Contratos.
-3. **Parte de baixo:** o botão de **Modo escuro** / **Modo claro**, a **Central de ajuda**, as **Configurações** e o seu nome com o perfil (por exemplo, "Gestor") e o botão **Sair**.
+4. **Parte de baixo:** o botão de **Modo escuro** / **Modo claro**, o **FAQ ↗** (abre a central de ajuda para os parceiros em uma nova aba), as **Configurações** e o seu nome com o perfil (por exemplo, "Gestor") e o botão **Sair**.
 
-![Visão geral do WOS: menu lateral à esquerda e a tela Início aberta.](prints/02-home.jpg)
-*📸 Visão geral do WOS: menu lateral à esquerda e a tela Início aberta.*
+![Visão geral do WOS: menu lateral à esquerda, o Painel aberto e o rosto da Laura na lateral direita.](prints/02-home.jpg)
+*📸 Visão geral do WOS: menu lateral à esquerda, o Painel aberto e o rosto da Laura na lateral direita.*
 
 Para ganhar espaço na tela, recolha o menu: ele vira uma faixa estreita só com os ícones.
 
-- **Início** (Visão geral): O que está esperando você e a agenda do espaço.
+- **Laura**: Sua assistente: aprova reservas, faz check-ins, responde visitas, bloqueia datas e chama o suporte.
+- **Painel** (Visão geral): O que está esperando você e a agenda do espaço.
 - **Performance** (Visão geral): Como seus escritórios aparecem para os clientes.
 - **Vitrine** (Serviços e operações): Seus anúncios de escritórios, salas e espaços de eventos.
 - **Gestão de Serviços ↗** (Serviços e operações): Abre em outra plataforma (a seta ↗ indica isso).
 - **Financeiro** (Administração): Repasses e extratos do seu espaço.
 - **Contratos** (Administração): Contratos dos escritórios privativos.
-- **Central de ajuda · Configurações** (Geral): Suporte, equipe, termo e dados do espaço.
+- **FAQ ↗ · Configurações** (Geral): Perguntas frequentes, equipe, termo e dados do espaço.
 
 > **ℹ️ Itens com "Em breve"** ainda não estão disponíveis. Eles aparecem no menu para você saber o que está chegando, mas não abrem. É o caso de **Operações**, por exemplo.
 
@@ -134,13 +136,13 @@ Para ganhar espaço na tela, recolha o menu: ele vira uma faixa estreita só com
 
 Prefere a tela escura? Clique em **Modo escuro**, na parte de baixo do menu. Para voltar, clique em **Modo claro**. O WOS lembra a sua escolha neste navegador.
 
-![A tela Início no modo escuro.](prints/51-tema-escuro.jpg)
-*📸 A tela Início no modo escuro.*
+![O Painel no modo escuro.](prints/51-tema-escuro.jpg)
+*📸 O Painel no modo escuro.*
 
 #### No celular
 
-- No topo fica o nome **WOS**.
-- Embaixo há uma barra com **Início**, **Vitrine** e **Mais**. Em **Mais** estão o seletor de unidade, os outros itens do menu, o modo escuro e o botão **Sair**.
+- No topo fica o nome **WOS** e o botão **+**, que começa uma nova conversa com a Laura.
+- Embaixo há uma barra com **Laura**, **Painel**, **Vitrine** e **Mais**. Em **Mais** estão o seletor de unidade, os outros itens do menu, o modo escuro e o botão **Sair**.
 
 ![O WOS no celular, com a barra de navegação embaixo.](prints/07-mobile-home.jpg)
 *📸 O WOS no celular, com a barra de navegação embaixo.*
@@ -160,14 +162,14 @@ Se a sua empresa tem mais de um espaço na Woba, cada unidade é gerenciada sepa
 
 2️⃣ Na lista `Suas unidades`, clique na unidade desejada. Para achar mais rápido, digite o nome em **Buscar unidade**.
 
-✅ O WOS recarrega na tela Início, já com os dados da nova unidade. Sua escolha fica salva para a próxima vez.
+✅ O WOS recarrega no Painel, já com os dados da nova unidade. Sua escolha fica salva para a próxima vez.
 
 ![Seletor de unidade aberto, com a lista de unidades da empresa.](prints/06-seletor-unidade.jpg)
 *📸 Seletor de unidade aberto, com a lista de unidades da empresa.*
 
 ### Boas-vindas
 
-Nos dois primeiros acessos, a tela Início mostra uma apresentação rápida do WOS em 3 passos: `Boas-vindas ao WOS`, `Mais que reservas` e `Tudo ao seu alcance`.
+Nos dois primeiros acessos, o Painel mostra uma apresentação rápida do WOS em 3 passos: `Boas-vindas ao WOS`, `Mais que reservas` e `Tudo ao seu alcance`.
 
 - Use **Próximo** e **Voltar** para navegar e **Começar** no último passo.
 - Prefere pular? Clique em **Explorar por conta própria**.

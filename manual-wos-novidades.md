@@ -2,12 +2,21 @@
 tags: [manual-wos, partner, novidades]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 
 # Manual do WOS: novidades por versão
 
 O que mudou para o parceiro em cada versão de produção do WOS. A entrada mais recente fica no topo.
+
+## prd-3.3.4-all — 2026-12-07
+
+Manual v2.3. Inclui a Laura, liberada para todos os parceiros na prd-3.3.1-all.
+
+- **Laura, sua assistente no WOS.** Ela aprova ou recusa reservas, faz check-ins, responde visitas e bloqueia datas, sempre com a sua confirmação, por texto ou por áudio. Artigo novo [[manual-wos-laura|Laura, sua assistente no WOS]].
+- **Suporte pela Laura.** As dúvidas e os problemas vão para a Laura, que leva a conversa ao suporte da Woba quando precisa. As respostas do suporte, com anexos, chegam na própria conversa. A Central de ajuda, o "Reportar um problema" e o botão "Dúvidas? Fale com a gente" saíram; as perguntas frequentes ficam em **FAQ ↗**. Artigo [[manual-wos-ajuda-e-suporte|Ajuda e suporte]].
+- **"Início" virou "Painel"** no menu, que agora começa pelo item **Laura**. No celular, a barra de baixo tem **Laura**, **Painel**, **Vitrine** e **Mais**. Artigos [[manual-wos-acessar-o-wos|Acessar o WOS]] e [[manual-wos-home-reservas-e-visitas|Painel, reservas e visitas]].
+- **Preenchimento rápido com a Laura** no cadastro de anúncios da Vitrine. Artigo [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]].
 
 ## prd-3.3.3-all — 2026-12-05
 
@@ -17,7 +26,7 @@ Manual v2.2.
 
 ## prd-3.3.1-all — 2026-12-04
 
-Sem mudanças visíveis para o parceiro.
+A Laura foi liberada para todos os parceiros. Ela entrou no manual na v2.3 (veja a entrada da prd-3.3.4-all).
 
 ## prd-3.3.0-all — 2026-12-03
 

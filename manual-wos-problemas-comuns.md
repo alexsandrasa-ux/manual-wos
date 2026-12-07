@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-05
+updated: 2026-12-07
 id: problemas-comuns
-versao_wos: prd-3.3.3-all
+versao_wos: prd-3.3.4-all
 ---
 
 # Problemas comuns
@@ -20,7 +20,7 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 → Seu perfil não inclui essa tela. Clique em **Voltar** e, se precisar do acesso, peça a um Gestor da conta (veja «Perfis de acesso», no artigo [[manual-wos-configuracoes-e-equipe|Configurações e equipe]]).
 
 **❌ "As pendências dos escritórios estão temporariamente indisponíveis."**  
-→ Aparece no cartão de pendências do Início quando a lista de escritórios que precisam de atenção não carregou a tempo. Clique em **Tentar novamente**. Se continuar, aguarde alguns minutos ou fale com a Woba. Enquanto isso, você pode conferir os escritórios direto na Vitrine.
+→ Aparece no cartão de pendências do Painel quando a lista de escritórios que precisam de atenção não carregou a tempo. Clique em **Tentar novamente**. Se continuar, aguarde alguns minutos ou fale com a Woba. Enquanto isso, você pode conferir os escritórios direto na Vitrine.
 
 **❌ Um item do menu não aparece para mim**  
 → Pode ser o seu perfil de acesso ou uma função que só existe para espaços com escritórios privativos (Performance, Contratos, Gestão de Serviços). Confira também se a unidade certa está selecionada.
@@ -65,7 +65,7 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 → Uma das seções que você mudou não está liberada para o seu perfil. Peça a um Gestor para fazer essa parte.
 
 **❌ Aparece uma mensagem de instabilidade com "Tentar novamente"**  
-→ Clique em **Tentar novamente**. Se o erro continuar por alguns minutos, use «Reportar um problema», no artigo [[manual-wos-ajuda-e-suporte|Ajuda e suporte]] ou o WhatsApp.
+→ Clique em **Tentar novamente**. Se o erro continuar por alguns minutos, conte para a Laura (veja o artigo [[manual-wos-ajuda-e-suporte|Ajuda e suporte]]).
 
 **❌ Os botões da visita estão desabilitados ("Só o Gestor pode responder")**  
 → Só o perfil Gestor responde visitas. Peça a um Gestor da conta.
@@ -74,7 +74,7 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 → Outra pessoa reservou o horário enquanto você escolhia. Selecione outro horário da lista.
 
 **❌ "Não é possível responder esta visita pelo WOS."**  
-→ Essa visita precisa ser tratada pelo suporte. Fale com a Woba pelo WhatsApp.
+→ Essa visita precisa ser tratada pelo suporte. Fale com a Woba pela Laura.
 
 **❌ "Sala de reunião aceita até 25 posições."**  
 → Acima de 25 posições, cadastre o espaço como «espaço de eventos», no artigo [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]].
@@ -85,11 +85,11 @@ As situações mais frequentes e como resolver cada uma. Os erros de login e de 
 **❌ O Financeiro não aparece no menu**  
 → O Financeiro é dos perfis Gestor e Financeiro. Se você precisa de acesso, peça a quem administra a sua equipe.
 
-**❌ Troquei de unidade e voltei para a tela Início**  
-→ Isso é esperado. Ao trocar de unidade, o WOS recarrega na tela Início com os dados da nova unidade.
+**❌ Troquei de unidade e voltei para o Painel**  
+→ Isso é esperado. Ao trocar de unidade, o WOS recarrega no Painel com os dados da nova unidade.
 
 **❌ "Não foi possível registrar o aceite. Tente de novo."**  
-→ Clique em **Tentar de novo**. Se continuar, clique em **Agora não** ou feche a janela no **X** (ela volta no próximo login) e avise a Woba pela Central de ajuda.
+→ Clique em **Tentar de novo**. Se continuar, clique em **Agora não** ou feche a janela no **X** (ela volta no próximo login) e avise a Woba pela Laura.
 
 **❌ Não encontro o botão para aprovar várias reservas de uma vez**  
-→ No novo Início, as reservas são aprovadas ou recusadas uma por uma, em **Aguardando você**.
+→ No Painel, as reservas são aprovadas ou recusadas uma por uma, em **Aguardando você**.
