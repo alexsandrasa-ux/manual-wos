@@ -2,12 +2,18 @@
 tags: [manual-wos, partner, novidades]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Manual do WOS: novidades por versão
 
 O que mudou para o parceiro em cada versão de produção do WOS. A entrada mais recente fica no topo.
+
+## prd-3.3.6-all — 2026-12-17
+
+Manual v2.4.
+
+- **Cadastro de espaço de eventos sem termo de repasse.** O cartão **Termo de repasse** e a caixa **Concordo com os termos de repasse** saíram do formulário: agora é só preencher e clicar em **Salvar espaço de eventos**. Artigo [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]].
 
 ## prd-3.3.4-all — 2026-12-07
 

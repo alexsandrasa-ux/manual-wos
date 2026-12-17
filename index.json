@@ -1,8 +1,8 @@
 {
   "manual": "Manual do parceiro — WOS",
-  "versao_manual": "2.3",
-  "versao_wos": "prd-3.3.4-all",
-  "gerado_em": "2026-12-07",
+  "versao_manual": "2.4",
+  "versao_wos": "prd-3.3.6-all",
+  "gerado_em": "2026-12-17",
   "artigos": [
     {
       "id": "acessar-o-wos",
@@ -69,8 +69,8 @@
       "titulo": "Vitrine (anúncios)",
       "arquivo": "manual-wos-vitrine-anuncios.md",
       "resumo": "Como criar, editar, atualizar, pausar e excluir anúncios de escritório privativo, sala de reunião e espaço de eventos.",
-      "sha256": "49168a1ed38ec17aebb8ef07966bd18146691272c0571dd8f82ba2ee210999dc",
-      "atualizado_em": "2026-12-07",
+      "sha256": "2362f40480639b50d987f9c8b3557f72c3146bba3a541b84d9755588546193c8",
+      "atualizado_em": "2026-12-17",
       "prints": [
         "08-vitrine-cards.jpg",
         "09-vitrine-lista.jpg",

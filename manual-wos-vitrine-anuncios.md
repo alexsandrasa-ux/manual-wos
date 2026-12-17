@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-07
+updated: 2026-12-17
 id: vitrine-anuncios
-versao_wos: prd-3.3.4-all
+versao_wos: prd-3.3.6-all
 ---
 
 # Vitrine (anúncios)
@@ -168,19 +168,17 @@ Auditórios, terraços e outros espaços com **mais de 25 posições** ficam na 
    - **Disponibilidade** atual do espaço.
    - **Preços:** **Preço por hora** e **Preço da diária**. Os dois são opcionais e independentes.
 
-3️⃣ Leia o **Termo de repasse** e marque **Concordo com os termos de repasse**.
-
-4️⃣ Clique em **Salvar espaço de eventos**.
+3️⃣ Clique em **Salvar espaço de eventos**.
 
 ✅ Aparece `Espaço de eventos salvo.`
 
 ![Cadastro de espaço de eventos: fotos e dados gerais.](prints/41-novo-evento-form.jpg)
 *📸 Cadastro de espaço de eventos: fotos e dados gerais.*
 
-![Preços e termo de repasse do espaço de eventos.](prints/42-novo-evento-precos.jpg)
-*📸 Preços e termo de repasse do espaço de eventos.*
+![Preços e horário de funcionamento do espaço de eventos.](prints/42-novo-evento-precos.jpg)
+*📸 Preços e horário de funcionamento do espaço de eventos.*
 
-> **ℹ️ Comissão e reservas:** a comissão da Woba nos espaços de eventos é de 20% sobre o valor que você definir. Quando chegar uma solicitação de reserva, aprove ou recuse pelo WOS.
+> **ℹ️ Reservas:** o cadastro não tem mais o passo de concordar com o termo de repasse. Quando chegar uma solicitação de reserva, aprove ou recuse pelo WOS.
 
 > **💡 Bom saber:** o espaço de eventos segue o horário de funcionamento do edifício. Não há rascunho: o cadastro precisa ser concluído de uma vez. Na edição, para tirar uma foto, substitua-a por outra.
 
