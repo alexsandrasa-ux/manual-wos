@@ -2,12 +2,18 @@
 tags: [manual-wos, partner, novidades]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Manual do WOS: novidades por versão
 
 O que mudou para o parceiro em cada versão de produção do WOS. A entrada mais recente fica no topo.
+
+## prd-3.3.7-all — 2026-12-19
+
+Manual v2.5.
+
+- **Lembrete do preço líquido.** Até 31/12/2026, o Painel e a Vitrine avisam quem tem escritório privativo que, a partir de 01/01/2027, o preço passa a ser líquido, sem IBS e CBS. O botão **Entenda a mudança** explica o que acontece e **Atualizar preço** leva à Vitrine. Artigos [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]] e [[manual-wos-home-reservas-e-visitas|Painel, reservas e visitas]].
 
 ## prd-3.3.6-all — 2026-12-17
 

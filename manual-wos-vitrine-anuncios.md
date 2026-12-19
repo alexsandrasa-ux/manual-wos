@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-17
+updated: 2026-12-19
 id: vitrine-anuncios
-versao_wos: prd-3.3.6-all
+versao_wos: prd-3.3.7-all
 ---
 
 # Vitrine (anúncios)
@@ -36,6 +36,20 @@ A Vitrine reúne os anúncios do seu espaço, que são o que os clientes Woba ve
 
 ![Vitrine em visualização de lista.](prints/09-vitrine-lista.jpg)
 *📸 Vitrine em visualização de lista.*
+
+### Lembrete do preço líquido
+
+Até 31/12/2026, quem tem escritório privativo vê no alto da Vitrine o aviso `Seu preço já está com o valor líquido?`. A partir de 01/01/2027, o preço dos escritórios privativos passa a ser líquido, sem IBS e CBS, e o aviso some.
+
+- Clique em **Entenda a mudança** para abrir a janela com a explicação. Ela diz que os tributos serão somados ao valor do escritório e destacados na nota fiscal, e que escritórios já ocupados não entram nesta atualização.
+- Para conferir o preço, abra o escritório e clique em **Editar**. Faça isso escritório por escritório. Quem já atualizou não precisa fazer mais nada.
+- Se o preço não for atualizado até a data, o valor cadastrado hoje passa a ser considerado líquido, e o cliente paga o valor do escritório mais os tributos.
+
+![Vitrine com o lembrete do preço líquido no alto.](prints/64-vitrine-preco-liquido.jpg)
+*📸 Vitrine com o lembrete do preço líquido no alto.*
+
+![Janela "Entenda a mudança", com o motivo e o que acontece se o preço não for atualizado.](prints/65-entenda-mudanca.jpg)
+*📸 Janela "Entenda a mudança".*
 
 ### Criar um anúncio
 

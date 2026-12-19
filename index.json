@@ -1,8 +1,8 @@
 {
   "manual": "Manual do parceiro — WOS",
-  "versao_manual": "2.4",
-  "versao_wos": "prd-3.3.6-all",
-  "gerado_em": "2026-12-17",
+  "versao_manual": "2.5",
+  "versao_wos": "prd-3.3.7-all",
+  "gerado_em": "2026-12-19",
   "artigos": [
     {
       "id": "acessar-o-wos",
@@ -48,8 +48,8 @@
       "titulo": "Painel, reservas e visitas",
       "arquivo": "manual-wos-home-reservas-e-visitas.md",
       "resumo": "O que aparece no Painel (Aguardando você e Agenda), como aprovar ou recusar reservas, filtrar a agenda, conferir o documento do usuário, fazer check-in e responder ou cancelar visitas de leads.",
-      "sha256": "d1cb1017cb16156cebcd0a7bf35eaf245d00c84efeccd71d017c8babbf4d4167",
-      "atualizado_em": "2026-12-07",
+      "sha256": "0e133266946446c96728c683a3c60d806881e6dbdab645d0a489a5cc22f32cb2",
+      "atualizado_em": "2026-12-19",
       "prints": [
         "02-home.jpg",
         "03-home-pendentes.jpg",
@@ -61,7 +61,8 @@
         "37-visita-sugerir-horario.jpg",
         "38-visita-recusar.jpg",
         "48-agenda-filtrar.jpg",
-        "49-visita-cancelar.jpg"
+        "49-visita-cancelar.jpg",
+        "63-home-preco-liquido.jpg"
       ]
     },
     {
@@ -69,8 +70,8 @@
       "titulo": "Vitrine (anúncios)",
       "arquivo": "manual-wos-vitrine-anuncios.md",
       "resumo": "Como criar, editar, atualizar, pausar e excluir anúncios de escritório privativo, sala de reunião e espaço de eventos.",
-      "sha256": "2362f40480639b50d987f9c8b3557f72c3146bba3a541b84d9755588546193c8",
-      "atualizado_em": "2026-12-17",
+      "sha256": "f17d7a1fa1520a0387dd43ac5ade508862607dc2c3db2bab5fc97af84d1f1daa",
+      "atualizado_em": "2026-12-19",
       "prints": [
         "08-vitrine-cards.jpg",
         "09-vitrine-lista.jpg",
@@ -84,7 +85,9 @@
         "40-vitrine-eventos.jpg",
         "41-novo-evento-form.jpg",
         "42-novo-evento-precos.jpg",
-        "62-vitrine-laura.jpg"
+        "62-vitrine-laura.jpg",
+        "64-vitrine-preco-liquido.jpg",
+        "65-entenda-mudanca.jpg"
       ]
     },
     {
@@ -178,8 +181,8 @@
       "titulo": "Perguntas frequentes",
       "arquivo": "manual-wos-perguntas-frequentes.md",
       "resumo": "Perguntas frequentes dos parceiros sobre o WOS.",
-      "sha256": "46c9f99dbe738124083e690d3a0bca7ab3f94e496cdbf9994437b58a3238e934",
-      "atualizado_em": "2026-12-07",
+      "sha256": "f282e59890dbd022beff4ab95b35b683c258fbc79e42c49f83709501d3cbedba",
+      "atualizado_em": "2026-12-19",
       "prints": []
     }
   ]

@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-07
+updated: 2026-12-19
 id: perguntas-frequentes
-versao_wos: prd-3.3.4-all
+versao_wos: prd-3.3.7-all
 ---
 
 # Perguntas frequentes
@@ -64,6 +64,10 @@ Se você é Gestor, vá em **Configurações → Equipe** e clique em **Adiciona
 
 **A pessoa que convidei já tem conta na Woba. Ela vai perder a senha?**  
 Não. Ao abrir o convite, ela só confirma o acesso ao seu coworking e continua usando a senha atual.
+
+#### O que muda no preço dos escritórios privativos em 01/01/2027?
+
+A partir dessa data o preço passa a ser líquido, sem IBS e CBS, e os tributos são somados ao valor e destacados na nota fiscal. Confira o preço em **Editar**, escritório por escritório, até 31/12/2026. Se não atualizar, o valor cadastrado hoje passa a ser tratado como líquido. Escritórios já ocupados não entram nesta atualização. Veja [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]].
 
 #### Ficou com *alguma* dúvida?
 

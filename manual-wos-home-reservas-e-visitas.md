@@ -2,9 +2,9 @@
 tags: [manual-wos, partner, guia-de-uso]
 status: publicado
 owner: Alexsandra Daiane de Sá
-updated: 2026-12-07
+updated: 2026-12-19
 id: home-reservas-e-visitas
-versao_wos: prd-3.3.4-all
+versao_wos: prd-3.3.7-all
 ---
 
 # Painel, reservas e visitas
@@ -19,6 +19,10 @@ O Painel é o seu ponto de partida diário. Ele junta o que está esperando uma 
 
 - **Saudação:** "Bom dia", "Boa tarde" ou "Boa noite", com o seu nome.
 - **Aviso da Laura:** `Resolva em um clique com a Laura`, com o botão **Resolver com a Laura**.
+- **Lembrete do preço líquido (até 31/12/2026):** para quem tem escritório privativo, o aviso `Até 31/12, confira se o preço dos seus escritórios privativos já está líquido` ocupa o lugar do aviso da Laura. O botão **Atualizar preço** leva à Vitrine (só aparece para quem tem acesso a ela), e **Entenda a mudança** abre a explicação. Nos últimos dias o título muda para `Faltam # dias…` e, no dia 31, para `Hoje é o último dia…`. Depois de 01/01/2027 o aviso da Laura volta ao normal. Mais detalhes em [[manual-wos-vitrine-anuncios|Vitrine (anúncios)]].
+
+![O lembrete do preço líquido no topo do Painel.](prints/63-home-preco-liquido.jpg)
+*📸 O lembrete do preço líquido no topo do Painel.*
 - **Aguardando você:** tudo o que precisa de uma ação sua, com o total ao lado do título. Os botões no topo separam por assunto:  Quando não há nada pendente, aparece `Você está em dia`.
    - **Reservas:** reservas para aprovar ou recusar.
    - **Visitas:** visitas de leads para responder (veja a seção «Visitas»).
